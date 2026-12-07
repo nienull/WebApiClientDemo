@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option csharp_namespace = "WebApiClientDemo.Protos";
+
+package database;
+
+service Database {
+  rpc AddCourse (AddCourseRequest) returns (AddCourseReply);
+}
+
+message AddCourseRequest {
+  Course course = 1;
+}
+
+message Course {
+  string name = 1;
+  int32 teacherId = 2;
+  int32 mainCourseId = 3;
+}
+
+message AddCourseReply {
+  string message = 1;
+}

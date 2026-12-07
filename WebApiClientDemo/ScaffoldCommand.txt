@@ -1,0 +1,4 @@
+﻿Scaffold-DbContext "[ConnectionString]" Microsoft.EntityFrameworkCore.SqlServer -OutputDir [FolderName]
+
+// In Visual Studio Code
+dotnet ef dbcontext scaffold "[ConnectionString]" Microsoft.EntityFrameworkCore.SqlServer -o [FolderName]
